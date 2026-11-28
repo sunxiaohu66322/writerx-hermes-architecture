@@ -1,0 +1,22 @@
+{
+  "ok": true,
+  "repo_url": "https://github.com/sunxiaohu66322/writerx-hermes-architecture",
+  "visibility": "public",
+  "owner": "sunxiaohu66322",
+  "name": "writerx-hermes-architecture",
+  "commit_sha_local": "",
+  "commit_sha_remote": "",
+  "head_match": false,
+  "included_files": 69,
+  "included_bytes": 893811,
+  "skipped_files": 0,
+  "skipped_reasons": {},
+  "secret_hits": 0,
+  "excluded_rule_hits": 0,
+  "remote_tree_bad_hits": -1,
+  "staging_path": "D:\\DSH_CA~1\\cache\\tmp\\ghpush-asm-writerx-hermes-architecture-20261128-235629",
+  "manifest_path": "D:\\DSH_CA~1\\cache\\tmp\\ghpush-asm-writerx-hermes-architecture-20261128-235629\\_GITHUB_MANIFEST.json",
+  "report_path": "D:\\DSH_CA~1\\cache\\tmp\\ghpush-asm-writerx-hermes-architecture-20261128-235629\\_GITHUB_REPORT.json",
+  "dry_run": true,
+  "note": "dry-run only"
+}
