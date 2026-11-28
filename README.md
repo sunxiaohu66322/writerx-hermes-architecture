@@ -1,6 +1,6 @@
 # WriterX Hermes（改编版） · 架构快照仓库
 
-> **最新版本不在本行写死**：请看 [VERSIONS.md](VERSIONS.md) 第一行，或 GitHub 的 `/tags` 页（两者都是实时的）。本文件最近一次随 **v6** 更新（2026-11-29）。｜由 DSH skill `github-project-push` 上传｜用途：给看不到本机、打不开端口的外部 AI（ChatGPT / Claude / 其它）读懂这套系统「是什么 / 由哪几层组成 / 数据怎么流 / 现在做到哪一步 / 哪些还没做 / 怎么改」。
+> **最新版本不在本行写死**：请看 [VERSIONS.md](VERSIONS.md) 第一行，或 GitHub 的 `/tags` 页（两者都是实时的）。本文件每次同步都会重写，因此**不写死版本号**。｜由 DSH skill `github-project-push` 上传｜用途：给看不到本机、打不开端口的外部 AI（ChatGPT / Claude / 其它）读懂这套系统「是什么 / 由哪几层组成 / 数据怎么流 / 现在做到哪一步 / 哪些还没做 / 怎么改」。
 > 这是**结构化架构快照**，不是可直接运行的部署包，也不是完整源码压缩包。上传时原安装目录 `H:\WriterXHermes` 一个字节未改。
 
 ## 0 · 版本记录（第三方 AI 请先读这里）
