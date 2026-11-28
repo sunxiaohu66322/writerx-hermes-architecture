@@ -2,7 +2,7 @@
 
 > 执行者：包 C 叶子节点（未再委派任何子任务）
 > 改造契约：`G:\Users\Administrator\Documents\WriterX\_图片资料包-改造契约-v1.md`（§1 分工 / §2.3 frames 数据模型 / §6 轮播 / §7 验收）
-> 唯一改动文件：`H:\新建文件夹\WriterX Hermes\app\1007\dsh\node_modules\@writerx\dsh-client-ui-novel-shelf\lib\client.js`
+> 唯一改动文件：`H:\WriterXHermes\app\1007\dsh\node_modules\@writerx\dsh-client-ui-novel-shelf\lib\client.js`
 > 时间：2026-11-14 00:17–00:2x +08:00
 
 ## 1. 备份（§7.1）

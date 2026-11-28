@@ -51,7 +51,7 @@ await store.restoreAssets(backupDir, { dryRun: false });  // 基础恢复
 ## 测试
 
 ```powershell
-& 'H:\新建文件夹\WriterX Hermes\app\1007\node\node.exe' test\stage1.test.mjs
+& 'H:\WriterXHermes\app\1007\node\node.exe' test\stage1.test.mjs
 ```
 
 九项验收在 `%TEMP%\writerx-style-assets-test\<uuid>\` 独立临时目录跑，真实数据根只在最后的生产初始化脚本里显式建立。

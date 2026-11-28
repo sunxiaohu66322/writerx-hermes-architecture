@@ -1,6 +1,6 @@
 # 包 B · Host 后端 交付报告（本地图片资料包改造 v1）
 
-- 目标文件（唯一改动的生产文件）：`H:\新建文件夹\WriterX Hermes\app\1007\dsh\node_modules\@writerx\dsh-client-ui-novel-shelf\lib\index.js`
+- 目标文件（唯一改动的生产文件）：`H:\WriterXHermes\app\1007\dsh\node_modules\@writerx\dsh-client-ui-novel-shelf\lib\index.js`
 - 契约：`G:\Users\Administrator\Documents\WriterX\_图片资料包-改造契约-v1.md`（§1 分工 / §2 数据模型 / §3 路由 / §7 验收）
 - 施工时间：2026-11-14 00:16–00:40 +08:00
 - 改动性质：打包 ESM bundle 直改 js；**未新增任何 import/require**（顶部 11 行 import 原样，仅复用 `node:crypto`(randomBytes)、`node:fs/promises`(readFile/readdir/realpath/stat/mkdir/rm/writeFile)、`node:path`(extname/isAbsolute/isInside 用的 resolve/sep) 等已有符号）

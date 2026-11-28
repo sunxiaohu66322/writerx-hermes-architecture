@@ -1,6 +1,6 @@
 # 包 A · 前端面板交付（WriterX 本地图片资料包改造）
 
-- 唯一改动文件：`H:\新建文件夹\WriterX Hermes\app\1007\dsh\node_modules\@writerx\dsh-client-ui-creation-tools\lib\client.js`
+- 唯一改动文件：`H:\WriterXHermes\app\1007\dsh\node_modules\@writerx\dsh-client-ui-creation-tools\lib\client.js`
 - 改前备份：`client.js.bak-本地图包改造-A-20261114-002747`（同级目录，`-LiteralPath` 复制，已核验存在）
 - 契约：`G:\Users\Administrator\Documents\WriterX\_图片资料包-改造契约-v1.md`（§1 分工 / §2 数据模型 / §3 B 路由 / §4 落书 / §5 面板 / §7 验收）
 - 未写其它任何文件；未碰 `@deepseek-ai`、正版 DSH、`chapters/*.md`；未起/重启 Electron。
@@ -52,7 +52,7 @@
 ## 5. node --check 原文
 
 ``
-命令：node --check "H:\新建文件夹\WriterX Hermes\app\1007\dsh\node_modules\@writerx\dsh-client-ui-creation-tools\lib\client.js"
+命令：node --check "H:\WriterXHermes\app\1007\dsh\node_modules\@writerx\dsh-client-ui-creation-tools\lib\client.js"
 stdout+stderr：[]   ← 空输出
 EXIT=0
 ``

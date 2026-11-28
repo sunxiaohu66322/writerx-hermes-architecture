@@ -32,7 +32,7 @@
 # WriterX Hermes（改编版） · 架构快照仓库
 
 > **当前 v2**（2026-11-13 刷新；v1 = 初始版，tag `v1`）｜由 DSH skill `github-project-push` 上传｜用途：给看不到本机、打不开端口的外部 AI（ChatGPT / Claude / 其它）读懂这套系统「是什么 / 由哪几层组成 / 数据怎么流 / 现在做到哪一步 / 哪些还没做 / 怎么改」。
-> 这是**结构化架构快照**，不是可直接运行的部署包，也不是完整源码压缩包。上传时原安装目录 `H:\新建文件夹\WriterX Hermes` 一个字节未改。
+> 这是**结构化架构快照**，不是可直接运行的部署包，也不是完整源码压缩包。上传时原安装目录 `H:\WriterXHermes` 一个字节未改。
 
 ## 0 · 版本记录（第三方 AI 请先读这里）
 
@@ -52,7 +52,7 @@
 
 | 层 | 真源位置 | 职责 | 仓库内对应 |
 |:--|:--|:--|:--|
-| **A 引导器 / 壳** | `H:\新建文件夹\WriterX Hermes\resources\app.asar`（签名件，只读） | 单实例锁、选 build、记账、import 载荷 | `src/A_引导器壳/` |
+| **A 引导器 / 壳** | `H:\WriterXHermes\resources\app.asar`（签名件，只读） | 单实例锁、选 build、记账、import 载荷 | `src/A_引导器壳/` |
 | **B 产品壳** | `H:\...\app\1007\app.asar` | 起 dsh web server 子进程（端口 **3876**）、URL token 换 HttpOnly cookie、Hub 会话 | `src/B_产品壳/` |
 | **C 内嵌 DSH 引擎** | `H:\...\app\1007\dsh\node_modules` | 完整 DSH agent 引擎 | **不搬**（体积 / 依赖），结构见 `01_架构.md` |
 | **D 用户 Profile** | `F:\Users\Administrator\AppData\Roaming\WriterX Hermes\dsh-home\profiles\hermes\` | `cordis.patch.yml`（v2 = 670 行 / 63 个 `- id:`）+ `@local/` 六插件 + `skills\`（junction → `I:\DSHHome\skills`） | `src/D_用户Profile/`、`src/D_插件/`、`src/D_技能Skills/` |
@@ -215,9 +215,9 @@
 
 | 层 | 真源位置 | 职责 | 包内对应 |
 |:--|:--|:--|:--|
-| **A 引导器/壳** | `H:\新建文件夹\WriterX Hermes\resources\app.asar`（签名件，只读） | 单实例锁、选 build、记账、import 载荷 | `src/A_引导器壳/` |
-| **B 产品壳** | `H:\新建文件夹\WriterX Hermes\app\1007\app.asar` | 起 dsh web server 子进程（**端口 3876**）、URL token 换 HttpOnly cookie | `src/B_产品壳/` |
-| **C 内嵌 DSH 引擎** | `H:\新建文件夹\WriterX Hermes\app\1007\dsh\node_modules`（`@deepseek-ai/*` 229 包 + `@writerx/*` 33 包） | 完整 DSH agent 引擎 | 不搬（体积/依赖），见 `01_架构.md` |
+| **A 引导器/壳** | `H:\WriterXHermes\resources\app.asar`（签名件，只读） | 单实例锁、选 build、记账、import 载荷 | `src/A_引导器壳/` |
+| **B 产品壳** | `H:\WriterXHermes\app\1007\app.asar` | 起 dsh web server 子进程（**端口 3876**）、URL token 换 HttpOnly cookie | `src/B_产品壳/` |
+| **C 内嵌 DSH 引擎** | `H:\WriterXHermes\app\1007\dsh\node_modules`（`@deepseek-ai/*` 229 包 + `@writerx/*` 33 包） | 完整 DSH agent 引擎 | 不搬（体积/依赖），见 `01_架构.md` |
 | **D 用户 Profile** | `F:\Users\Administrator\AppData\Roaming\WriterX Hermes\dsh-home\profiles\hermes\`（含 `dsh-home\`） | `cordis.patch.yml`（v2 = 670 行 / 63 个 `- id:`）+ `@local/` 六插件 + `skills\`（junction → `I:\DSHHome\skills`） | `src/D_用户Profile/`、`src/D_插件/`、`src/D_技能Skills/` |
 | **E 融合模块** | 9136 推演服务 / InkOS 书库 / 主书库 / 工程文档 | 场景推演 + 书库合并 + 能力补齐施工记录 | `docs/`、`02/03/04` |
 
@@ -441,7 +441,7 @@
 # 03 · 怎么改（逐文件六步 + 验收命令 + 回滚）
 
 > 适用对象：拿到本仓库、想给这套系统提改动建议或直接指导施工的外部 AI / 协作者。
-> **最重要的一条**：一切可改项在 **D 用户 Profile 层**。`H:\新建文件夹\WriterX Hermes` 是签名安装件，有完整性校验 + 自更新回滚，改它必被覆盖或触发回滚。不要往 `node_modules/`、`dist/`、`H:` 上挂改动。
+> **最重要的一条**：一切可改项在 **D 用户 Profile 层**。`H:\WriterXHermes` 是签名安装件，有完整性校验 + 自更新回滚，改它必被覆盖或触发回滚。不要往 `node_modules/`、`dist/`、`H:` 上挂改动。
 
 ## 0 · 开工六步（每次改动都按这个走）
 

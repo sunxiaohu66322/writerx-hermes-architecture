@@ -4,9 +4,9 @@
   "timezone": "Asia/Shanghai",
   "purpose": "给外部 AI 看架构的自包含离线包（不是调查报告/设计方案/源码压缩包）",
   "true_sources": {
-    "A_引导器_签名件只读": "H:\\新建文件夹\\WriterX Hermes\\resources\\app.asar",
-    "B_产品壳": "H:\\新建文件夹\\WriterX Hermes\\app\\1007\\app.asar",
-    "C_内嵌DSH引擎": "H:\\新建文件夹\\WriterX Hermes\\app\\1007\\dsh\\node_modules",
+    "A_引导器_签名件只读": "H:\\WriterXHermes\\resources\\app.asar",
+    "B_产品壳": "H:\\WriterXHermes\\app\\1007\\app.asar",
+    "C_内嵌DSH引擎": "H:\\WriterXHermes\\app\\1007\\dsh\\node_modules",
     "D_用户Profile与userData": "F:\\Users\\Administrator\\AppData\\Roaming\\WriterX Hermes\\dsh-home\\profiles\\hermes",
     "主书库": "F:\\Users\\Administrator\\Documents\\WriterX\\作品",
     "InkOS融合书库": "J:\\SimonApp\\AI-Workspace\\InkOS-Test (books = junction -> F: 主书库)",

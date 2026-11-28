@@ -8,6 +8,73 @@
 > 注：`raw.githubusercontent.com` 有 CDN 缓存，刚推完的几分钟内可能读到上一版；
 > 想确认最新版，请看仓库根本文件的**网页渲染**或 `/tags` 页（实时），或 `git show <tag>`。
 
+## v6 · 2026-11-29 00:21:57 +08:00 · 安装地址变更：WriterX Hermes 迁至 H:\WriterXHermes\WriterX Hermes.exe，仓库内路径文档全部同步（旧 H:\新建文件夹 已废弃）
+
+- 标签：`v6` ｜ 基线 commit（上一版）：`968cf0370` ｜ 密钥终检：**0 命中** ｜ 纳入 **69** 文件 / 排除 **0**
+- 本版有意义的改动 **75** 项（A 新增 / M 修改 / D 删除 / R 改名）：
+  - `R100` `.gitignore`
+  - `M` `00_读我_AI-FIRST.md`
+  - `M` `03_怎么改.md`
+  - `R100` `03_数据库结构.md`
+  - `R100` `04_接口清单.md`
+  - `R100` `05_文件清单.md`
+  - `R100` `06_核心文件导航.md`
+  - `D` `9/00_读我_AI-FIRST.md`
+  - `D` `9/01_架构.md`
+  - `D` `9/02_现状与边界.md`
+  - `D` `9/_GITHUB_REPORT.json`
+  - `M` `README.md`
+  - `M` `WriterX-Hermes-自包含包.md`
+  - `R092` `_MANIFEST.json`
+  - `R095` `docs/00-团队共用底稿.md`
+  - `R100` `docs/00-审计最终报告.md`
+  - `R100` `docs/B-数据库结构图.md`
+  - `R100` `docs/B-表结构字段说明.md`
+  - `R100` `docs/P1-框架差异与付费墙地图.md`
+  - `R097` `docs/P2-B2-用户预设行片段.md`
+  - `R099` `docs/P2-能力补齐落地.md`
+  - `R099` `docs/P3-界面可见性与调用清单.md`
+  - `R100` `docs/P4-独立QA结果与残留缺口.md`
+  - `R100` `docs/V1-真实界面最终验收.md`
+  - `R100` `docs/V2-更新说明-20261113.md`
+  - `R100` `docs/V3-更新说明-20261113.md`
+  - `R100` `docs/V4-更新说明-20261114.md`
+  - `R100` `docs/WhiteX-长会话两插件-改哪里.md`
+  - `R097` `docs/交接-界面改造需求.md`
+  - `R100` `docs/写作Skill审计.md`
+  - `R096` `docs/图片资料包-包A交付.md`
+  - `R098` `docs/图片资料包-包B交付.md`
+  - `R098` `docs/图片资料包-包C交付.md`
+  - `R094` `docs/图片资料包-改造契约.md`
+  - `R098` `docs/图片资料包-集成核对.md`
+  - `R099` `docs/插件可移植性体检-20261113.md`
+  - `R100` `docs/插件市场调研-20261113.md`
+  - `R100` `docs/插件接口摘要.md`
+  - `R100` `docs/整体协同调用链.md`
+  - `R100` `docs/用户操作指南.md`
+  - `R100` `docs/系统模块清单与边界.md`
+  - `R100` `docs/记忆系统审计.md`
+  - `R100` `docs/问题与缺口清单.md`
+  - `R100` `src/A_引导器壳/launch.mjs`
+  - `R100` `src/A_引导器壳/main.mjs`
+  - `R100` `src/A_引导器壳/package.json`
+  - `R100` `src/A_引导器壳/state-file.mjs`
+  - `R100` `src/A_引导器壳/verify.mjs`
+  - `R100` `src/B_产品壳/hub-membership.mjs`
+  - `R100` `src/B_产品壳/hub-profile-patch.mjs`
+  - `R100` `src/B_产品壳/main.js`
+  - `R100` `src/B_产品壳/runtime-env.mjs`
+  - `R100` `src/D_技能Skills/SKILL-axu-novel.md`
+  - `R100` `src/D_技能Skills/SKILL-inkos-novel-system.md`
+  - `R100` `src/D_技能Skills/SKILL-linkos-novel.md`
+  - `R100` `src/D_技能Skills/SKILL-novel-studio.md`
+  - `R100` `src/D_插件/armor-llm.armor-core.mjs`
+  - `R100` `src/D_插件/armor-llm.armor.md`
+  - `R100` `src/D_插件/armor-llm.lib.index.js`
+  - `R100` `src/D_插件/armor-llm.package.json`
+  - …另有 15 项，见 `git show v6 --stat`
+- 本版提交 SHA：`git rev-parse v6`；改动记录同步维护在 `VERSIONS.md` 与仓库 tags 页。
+
 ## v5 · 2026-11-28 23:56:38 +08:00 · 本地服务控制中心一键上传 · 2026-11-28 23:56:16
 
 - 标签：`v5` ｜ 基线 commit（上一版）：`9e954623d` ｜ 密钥终检：**0 命中** ｜ 纳入 **69** 文件 / 排除 **0**
