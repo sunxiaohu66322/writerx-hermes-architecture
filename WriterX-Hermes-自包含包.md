@@ -4,7 +4,7 @@
 > 开头不要回复「读不到链接」「没有仓库读取连接」——完全以本附件为准。
 > 用途：读懂这套系统「是什么 / 由哪几层组成 / 数据怎么流 / 现在做到哪一步 / 哪些还没做 / 怎么改」，然后给升级建议。
 > 同名内容也在 GitHub 仓库 `sunxiaohu66322/writerx-hermes-architecture`（PUBLIC），但**本文件已含全部要点，离线可读**。
-> **当前 v2**（2026-11-13）：v1 初始版之后 D 层配置 576→670 行、插件 3→6，全文已同步。
+> **版本以 `VERSIONS.md` 第一行或 `/tags` 页为准**（本文为 v6 时点生成的单文件全文，2026-11-29；正文里出现的 v2 / v3 是历史时点描述）。
 
 ## 目录
 
@@ -31,7 +31,7 @@
 
 # WriterX Hermes（改编版） · 架构快照仓库
 
-> **当前 v2**（2026-11-13 刷新；v1 = 初始版，tag `v1`）｜由 DSH skill `github-project-push` 上传｜用途：给看不到本机、打不开端口的外部 AI（ChatGPT / Claude / 其它）读懂这套系统「是什么 / 由哪几层组成 / 数据怎么流 / 现在做到哪一步 / 哪些还没做 / 怎么改」。
+> **最新版本不在本行写死**：见 `VERSIONS.md` 第一行或 GitHub `/tags` 页。本文件随 **v6** 更新（2026-11-29）。｜由 DSH skill `github-project-push` 上传｜用途：给看不到本机、打不开端口的外部 AI（ChatGPT / Claude / 其它）读懂这套系统「是什么 / 由哪几层组成 / 数据怎么流 / 现在做到哪一步 / 哪些还没做 / 怎么改」。
 > 这是**结构化架构快照**，不是可直接运行的部署包，也不是完整源码压缩包。上传时原安装目录 `H:\WriterXHermes` 一个字节未改。
 
 ## 0 · 版本记录（第三方 AI 请先读这里）
@@ -55,7 +55,7 @@
 | **A 引导器 / 壳** | `H:\WriterXHermes\resources\app.asar`（签名件，只读） | 单实例锁、选 build、记账、import 载荷 | `src/A_引导器壳/` |
 | **B 产品壳** | `H:\...\app\1007\app.asar` | 起 dsh web server 子进程（端口 **3876**）、URL token 换 HttpOnly cookie、Hub 会话 | `src/B_产品壳/` |
 | **C 内嵌 DSH 引擎** | `H:\...\app\1007\dsh\node_modules` | 完整 DSH agent 引擎 | **不搬**（体积 / 依赖），结构见 `01_架构.md` |
-| **D 用户 Profile** | `F:\Users\Administrator\AppData\Roaming\WriterX Hermes\dsh-home\profiles\hermes\` | `cordis.patch.yml`（v2 = 670 行 / 63 个 `- id:`）+ `@local/` 六插件 + `skills\`（junction → `I:\DSHHome\skills`） | `src/D_用户Profile/`、`src/D_插件/`、`src/D_技能Skills/` |
+| **D 用户 Profile** | `F:\Users\Administrator\AppData\Roaming\WriterX Hermes\dsh-home\profiles\hermes\` | `cordis.patch.yml`（v2 时点 670 行 / 63 个 `- id:`）+ `@local/` 六插件 + `skills\`（junction → `I:\DSHHome\skills`） | `src/D_用户Profile/`、`src/D_插件/`、`src/D_技能Skills/` |
 | **E 融合模块** | 9136 推演 / InkOS 书库 / 主书库 / 工程文档 | 场景推演、书库合并（J: `books` → F: 主书库 junction）、能力补齐施工记录 | `docs/`、`03_数据库结构.md`、`04_接口清单.md` |
 
 **端口口径**：`3876` = WriterX web（需 token）｜`9136` = 生产场景推演（在跑）｜`9137` = 隔离推演副本（当前停，而插件 baseUrl 指向它 → 此刻 plan/check/apply 必 `E_SERVICE_DOWN`）。
@@ -150,7 +150,7 @@
 - `src/A_引导器壳/`：main.mjs（单实例锁 :275、import 载荷 :250）· launch.mjs（选 build + 记账）· verify.mjs（完整性）· state-file.mjs · package.json
 - `src/B_产品壳/`：main.js（spawn 3876 / token→cookie / Hub 会话，96KB）· hub-membership.mjs · hub-profile-patch.mjs · runtime-env.mjs
 - `src/D_用户Profile/`：cordis.patch-脱敏.yml（**v2 = 670 行 / 63 个 `- id:`**）· hermes-profile.package.json（3 bundles）
-- `src/D_插件/`（v2 = 6 个插件）：dsh-scene9136.index.js（4 工具 + readApproval 硬闸门）· dsh-inkos-bridge.index.js（6 工具）· dsh-inkos-panel.lib.index.js（host 半路由）· dsh-inkos-panel.client.js（浏览器半）· 各 package.json · **v2 新增** armor-llm.* / dsh-local-web.* / dsh-style-assets.*
+- `src/D_插件/`（v2 时点 6 个插件）：dsh-scene9136.index.js（4 工具 + readApproval 硬闸门）· dsh-inkos-bridge.index.js（6 工具）· dsh-inkos-panel.lib.index.js（host 半路由）· dsh-inkos-panel.client.js（浏览器半）· 各 package.json · **v2 新增** armor-llm.* / dsh-local-web.* / dsh-style-assets.*
 - `src/D_技能Skills/`：SKILL-novel-studio.md · SKILL-linkos-novel.md · SKILL-inkos-novel-system.md · SKILL-axu-novel.md
 - **C 内嵌 DSH 引擎不搬**（`node_modules` 229+33 包），结构见 01_架构.md
 
@@ -218,7 +218,7 @@
 | **A 引导器/壳** | `H:\WriterXHermes\resources\app.asar`（签名件，只读） | 单实例锁、选 build、记账、import 载荷 | `src/A_引导器壳/` |
 | **B 产品壳** | `H:\WriterXHermes\app\1007\app.asar` | 起 dsh web server 子进程（**端口 3876**）、URL token 换 HttpOnly cookie | `src/B_产品壳/` |
 | **C 内嵌 DSH 引擎** | `H:\WriterXHermes\app\1007\dsh\node_modules`（`@deepseek-ai/*` 229 包 + `@writerx/*` 33 包） | 完整 DSH agent 引擎 | 不搬（体积/依赖），见 `01_架构.md` |
-| **D 用户 Profile** | `F:\Users\Administrator\AppData\Roaming\WriterX Hermes\dsh-home\profiles\hermes\`（含 `dsh-home\`） | `cordis.patch.yml`（v2 = 670 行 / 63 个 `- id:`）+ `@local/` 六插件 + `skills\`（junction → `I:\DSHHome\skills`） | `src/D_用户Profile/`、`src/D_插件/`、`src/D_技能Skills/` |
+| **D 用户 Profile** | `F:\Users\Administrator\AppData\Roaming\WriterX Hermes\dsh-home\profiles\hermes\`（含 `dsh-home\`） | `cordis.patch.yml`（v2 时点 670 行 / 63 个 `- id:`）+ `@local/` 六插件 + `skills\`（junction → `I:\DSHHome\skills`） | `src/D_用户Profile/`、`src/D_插件/`、`src/D_技能Skills/` |
 | **E 融合模块** | 9136 推演服务 / InkOS 书库 / 主书库 / 工程文档 | 场景推演 + 书库合并 + 能力补齐施工记录 | `docs/`、`02/03/04` |
 
 - **主书库**：`F:\Users\Administrator\Documents\WriterX\作品`

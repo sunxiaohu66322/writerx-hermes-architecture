@@ -27,8 +27,8 @@
 
 - `src/A_引导器壳/`：main.mjs（单实例锁 :275、import 载荷 :250）· launch.mjs（选 build + 记账）· verify.mjs（完整性）· state-file.mjs · package.json
 - `src/B_产品壳/`：main.js（spawn 3876 / token→cookie / Hub 会话，96KB）· hub-membership.mjs · hub-profile-patch.mjs · runtime-env.mjs
-- `src/D_用户Profile/`：cordis.patch-脱敏.yml（**v2 = 670 行 / 63 个 `- id:`**）· hermes-profile.package.json（3 bundles）
-- `src/D_插件/`（v2 = 6 个插件）：dsh-scene9136.index.js（4 工具 + readApproval 硬闸门）· dsh-inkos-bridge.index.js（6 工具）· dsh-inkos-panel.lib.index.js（host 半路由）· dsh-inkos-panel.client.js（浏览器半）· 各 package.json · **v2 新增** armor-llm.* / dsh-local-web.* / dsh-style-assets.*
+- `src/D_用户Profile/`：cordis.patch-脱敏.yml（**v2 时点 670 行 / 63 个 `- id:`**，后续版本未重数）· hermes-profile.package.json（3 bundles）
+- `src/D_插件/`（v2 时点 6 个插件）：dsh-scene9136.index.js（4 工具 + readApproval 硬闸门）· dsh-inkos-bridge.index.js（6 工具）· dsh-inkos-panel.lib.index.js（host 半路由）· dsh-inkos-panel.client.js（浏览器半）· 各 package.json · **v2 新增** armor-llm.* / dsh-local-web.* / dsh-style-assets.*
 - `src/D_技能Skills/`：SKILL-novel-studio.md · SKILL-linkos-novel.md · SKILL-inkos-novel-system.md · SKILL-axu-novel.md
 - **C 内嵌 DSH 引擎不搬**（`node_modules` 229+33 包），结构见 01_架构.md
 

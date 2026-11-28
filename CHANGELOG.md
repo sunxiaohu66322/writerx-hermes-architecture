@@ -8,6 +8,16 @@
 > 注：`raw.githubusercontent.com` 有 CDN 缓存，刚推完的几分钟内可能读到上一版；
 > 想确认最新版，请看仓库根本文件的**网页渲染**或 `/tags` 页（实时），或 `git show <tag>`。
 
+## v7 · 2026-11-29 00:52:29 +08:00 · 根文档版本号去硬编码：README/自包含包顶部「当前 v2」改为「以 VERSIONS.md 首行与 /tags 为准」，四份根文档的 v2 计数改为时点标注，消除外部 AI 误判版本
+
+- 标签：`v7` ｜ 基线 commit（上一版）：`298cfabd2` ｜ 密钥终检：**0 命中** ｜ 纳入 **69** 文件 / 排除 **0**
+- 本版有意义的改动 **4** 项（A 新增 / M 修改 / D 删除 / R 改名）：
+  - `M` `00_读我_AI-FIRST.md`
+  - `M` `README.md`
+  - `M` `WriterX-Hermes-自包含包.md`
+  - `M` `llms.txt`
+- 本版提交 SHA：`git rev-parse v7`；改动记录同步维护在 `VERSIONS.md` 与仓库 tags 页。
+
 ## v6 · 2026-11-29 00:21:57 +08:00 · 安装地址变更：WriterX Hermes 迁至 H:\WriterXHermes\WriterX Hermes.exe，仓库内路径文档全部同步（旧 H:\新建文件夹 已废弃）
 
 - 标签：`v6` ｜ 基线 commit（上一版）：`968cf0370` ｜ 密钥终检：**0 命中** ｜ 纳入 **69** 文件 / 排除 **0**
